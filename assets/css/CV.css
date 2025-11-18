@@ -1,0 +1,76 @@
+:root{
+  --blue:#1e73be;
+  --dark:#222;
+  --muted:#6b6b6b;
+  --paper:#ffffff;
+  --gutter:24px;
+  --max-width:980px;
+}
+
+/* Reset-ish */
+*{box-sizing:border-box}
+html,body{height:100%;background:#f2f6fb;font-family:'Open Sans',system-ui,Arial,Helvetica;line-height:1.4;color:var(--dark);margin:0;padding:0}
+
+/* Page container */
+.page{
+  max-width:var(--max-width);
+  margin:30px auto;
+  background:var(--paper);
+  padding:32px;
+  box-shadow:0 8px 30px rgba(30,40,60,0.08);
+  border-radius:6px;
+}
+
+/* Header */
+.header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.brand{display:flex;flex-direction:column}
+.name{
+  font-family:'Montserrat',sans-serif;
+  font-size:36px;
+  line-height:1;
+  color:#0b2340;
+  font-weight:800;
+}
+.subtitle{font-size:14px;color:var(--muted);margin-top:6px}
+.contact{width:320px;text-align:right;font-size:13px;color:var(--muted)}
+.contact a{color:var(--blue);text-decoration:none}
+.contact .address{font-weight:600;color:var(--dark)}
+.contact-info{margin-top:8px}
+
+/* Separator */
+hr.sep{border:0;height:2px;background:linear-gradient(90deg,var(--blue),transparent);margin:18px 0}
+
+/* Grid layout */
+.grid{display:grid;grid-template-columns:1fr 360px;gap:28px}
+
+/* Main column */
+.section{margin-bottom:18px}
+.section-title{color:var(--blue);font-size:20px;margin:0 0 12px 0}
+.job{margin-bottom:12px}
+.job .period{font-size:12px;color:var(--muted);font-weight:600}
+.job .title{font-weight:700;color:#0b2340;margin:6px 0}
+.job p{margin:6px 0;color:#333}
+
+/* Side column */
+.side .box{background:#fbfdff;padding:14px;border-radius:4px;margin-bottom:14px;border:1px solid #eef6fb}
+.side h3{margin:0 0 8px 0;font-size:14px;color:#0b2340}
+.small{font-size:13px;color:#333}
+.skill-list{list-style:none;padding:0;margin:0}
+.skill-list li{margin:6px 0;font-size:13px}
+
+/* Two-column in references */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.muted{color:var(--muted);font-size:13px}
+
+/* Minor separators */
+.mini-sep{border:none;border-top:1px solid #eef6fb;margin:10px 0}
+
+/* Footer additional info */
+footer.addinfo{margin-top:18px;padding-top:12px;border-top:1px dashed #e6eef6;color:var(--muted);font-size:13px}
+
+/* Responsive */
+@media (max-width:900px){
+  .grid{grid-template-columns:1fr;}
+  .contact{text-align:left;width:auto;margin-top:12px}
+  .header{flex-direction:column;align-items:flex-start}
+}
